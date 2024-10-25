@@ -22,7 +22,7 @@ A context is a storage container for a bucket of environment variables. We can a
 
 See: [Using Contexts](https://circleci.com/docs/2.0/contexts/)
 
-![Glue Context environment variables on CircleCI](./img/auth/circelci_glue_context.png)
+![Glue Context environment variables on CircleCI](./img/auth/circleci_glue_context.png)
 
 Create two environment variables within your context:
 
